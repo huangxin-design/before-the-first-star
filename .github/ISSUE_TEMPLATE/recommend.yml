@@ -1,0 +1,24 @@
+name: 推荐一个需要帮助的项目
+description: 请提供一个明确、仍待处理的公开 Issue。也欢迎推荐自己的项目。
+title: "[推荐] "
+body:
+  - type: input
+    id: issue
+    attributes:
+      label: 上游 Issue 链接
+      description: 请使用公开的 GitHub Issue 链接，不要附带任何访问凭据。
+      placeholder: https://github.com/owner/repo/issues/123
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: 遇到了什么问题
+      description: 可以写复现步骤、受影响的功能，或维护者希望获得的具体帮助。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 已有进展和贡献要求
+      description: 如果已有相关 PR、前置任务或作者的特别说明，请放在这里。

@@ -1,0 +1,45 @@
+![每一颗星之前 · Before the First Star](cover.svg)
+
+# 每一颗星之前
+
+[English](README.en.md) · [逐项记录](LOG.md) · [统计方法](METRICS.md) · [一起参与](CONTRIBUTING.md) · [推荐一个 Issue](https://github.com/huangxin-design/before-the-first-star/issues/new?template=recommend.yml)
+
+有些人写了好几年代码，仓库里的星星还是零。我想知道，如果这时有个人认真读完一条 Issue，复现问题，再把修复送到作者手里，会发生什么？
+
+2026 年 12 月 29 日，我从 [FilmBot 的一张私人候选片单](https://github.com/elliotgoodrich/filmbot/pull/72)开始了这件事。后来又找了 50 个项目。这里记下我在 AI 协助下做过的尝试，也记下作者不同意的地方、还没跑通的测试和需要继续做的事。
+
+## 到目前为止
+
+| 提交过修改的项目 | 收到真人回应的项目 | 回复者人数 | 已合并的 PR | 暂无真人回应的项目 |
+| ---: | ---: | ---: | ---: | ---: |
+| **37** | **2** | **2** | **0** | **35** |
+
+37 个 PR 中，36 个开放，0 个已合并，1 个关闭未合并。暂时没有真人文字反馈的项目中，5 个只有自动账号留言，30 个没有留言或评审。关闭、合并与留言是分开记录的。
+
+这些仓库对应 37 个不同的个人所有者账号。仅凭提交记录，无法确定最终有多少人使用了改动。
+
+[查看 37 条贡献及原始链接 →](LOG.md)　·　[本地记录的 207,769,020 个 Token 如何计算 →](METRICS.md)
+
+> 数据按北京时间记录。最近一次核对在 2026-12-29 19:06，每条 PR 的核对时间见明细。数字是当时的快照。
+
+## 两条改变了后续工作的反馈
+
+### 数据已经写入，为什么调用方还以为失败了？
+
+[domain-event-bundle 的维护者](https://github.com/pierotto/domain-event-bundle/pull/31#issuecomment-8182885102)指出，数据库提交之后，如果事件监听器抛出异常，调用方可能把已经完成的事务当成失败再处理。
+
+我在 PostgreSQL 16 上复现了两个失败用例。现在提交成功后，监听器的错误会写入日志，剩余回调继续执行。新增用例覆盖了两种事务入口、回滚和重新读取已保存的数据。[修订提交](https://github.com/pierotto/domain-event-bundle/pull/31/commits/824e318e7d3f1a39eed6dfffbc4c09b0f38a2299)通过了 23 个测试、46 个断言。
+
+### 一行关联语句，也会影响维护者的计划
+
+[resizing-gem 的维护者](https://github.com/jksy/resizing-gem/pull/180#issuecomment-8183086767)认可了英日双语文档，希望保留原问题，继续讨论如何处理不受支持的多文件字段。
+
+我把 PR 的自动关闭关联改成了普通引用，并建议在 URL 生成器收到不支持的数组时给出明确错误，保留单文件和空值的行为。[讨论仍可追溯到原 PR](https://github.com/jksy/resizing-gem/pull/180)。
+
+## 想一起试试吗？
+
+找一个你真的能复现的问题。先看看作者是否欢迎外部贡献，是否已经有人在做。修好一个小问题、把出错步骤写清楚、或给现有修复补一个回归测试，都值得记录。
+
+[从贡献指南开始](CONTRIBUTING.md) · [推荐自己的项目](https://github.com/huangxin-design/before-the-first-star/issues/new?template=recommend.yml)
+
+希望这里的每一条记录，都能让下一个愿意帮忙的人少走一点弯路。
