@@ -1,5 +1,5 @@
 name: 推荐一个需要帮助的项目
-description: 请提供一个明确、仍待处理的公开 Issue。也欢迎推荐自己的项目。
+description: 公益项目优先。欢迎推荐自己或他人项目中仍待解决的公开 Issue。
 title: "[推荐] "
 body:
   - type: input
@@ -17,6 +17,12 @@ body:
       description: 可以写复现步骤、受影响的功能，或维护者希望获得的具体帮助。
     validations:
       required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 谁会从这项改动中受益？
+      description: 可以说明项目的公益用途和修复后能完成的事情。请勿填写姓名、联系方式等个人信息。
+      placeholder: 例如，使用读屏软件的志愿者可以分辨“返回修改”和“提交报名”，独立完成报名。
   - type: textarea
     id: context
     attributes:
