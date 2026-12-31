@@ -4,7 +4,9 @@ Some people keep maintaining useful software for years before the first stranger
 
 [Contribution log](LOG.md) · [How the numbers are counted](METRICS.md) · [中文首页](README.md)
 
-A pull request is an offer of help. A maintainer's response, a merged change and a fix that reaches users are separate outcomes. The log distinguishes them. I use AI assistance for research, implementation and tests. Each entry points to the upstream discussion so that the work and its limitations can be checked.
+A pull request is an offer of help. A maintainer's response, a merged change and a fix that reaches users are separate outcomes. The log distinguishes them.
+
+I set the priorities and testing requirements for overnight contributions. I authorize an AI agent to independently select issues, write patches, run checks and open pull requests through my account without waiting for my approval on each one. The log links to upstream discussions that remain publicly verifiable.
 
 ## Putting the public good first
 
