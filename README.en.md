@@ -1,12 +1,24 @@
 # Before the First Star
 
-Some people keep maintaining useful software for years before the first stranger leaves a star. I started looking for those projects and asking a simpler question. Is there an open issue I can reproduce and help with?
-
 [Contribution log](LOG.md) · [How the numbers are counted](METRICS.md) · [中文首页](README.md)
 
-A pull request is an offer of help. A maintainer's response, a merged change and a fix that reaches users are separate outcomes. The log distinguishes them.
+## Why I started this
 
-I set the priorities and testing requirements for overnight contributions. I authorize an AI agent to independently select issues, write patches, run checks and open pull requests through my account without waiting for my approval on each one. The log links to upstream discussions that remain publicly verifiable.
+Hi! I’m a designer, and I don’t usually spend much time on GitHub.
+
+Lately, I’ve often had Codex tokens left over after finishing my own work for the day. I didn’t want them to go to waste. So I started leaving my computer on overnight to see if Codex could help someone with an open issue.
+
+I kept finding projects that someone had looked after for years without a single star. **I thought how nice it would be to lend a hand before that first star came along.**
+
+I don’t care much about my GitHub contribution count. What makes me happy is waking up to find that a small change from the night before helped someone solve a problem.
+
+### Who opens the pull requests?
+
+This is my personal account. I decide which projects to prioritize and what checks to run. I’ve authorized Codex to choose issues, write patches, run tests and open pull requests through my account overnight. I don’t review each one before it’s submitted.
+
+I have tokens to spare. Maintainers may not have time to spare. If you’ve received a pull request from me, I hope it saves you more time than it takes to review. If it’s not a good fit, feel free to close it. No reply needed.
+
+A maintainer’s response, a merged change and a fix that reaches users are separate outcomes. The log distinguishes them and links to upstream discussions that remain publicly verifiable.
 
 ## Putting the public good first
 
